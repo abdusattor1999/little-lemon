@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Little Lemon Restaurant</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            background-color: #fdf6ec;
+            color: #333;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #495e57;
+            padding: 1rem 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        nav .logo {
+            color: #f4ce14;
+            font-size: 1.8rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 1.5rem;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-size: 1rem;
+            transition: color 0.2s;
+        }
+
+        nav ul li a:hover {
+            color: #f4ce14;
+        }
+
+        /* Hero section */
+        .hero {
+            background-color: #495e57;
+            color: #fff;
+            padding: 5rem 2rem;
+            text-align: center;
+        }
+
+        .hero .badge {
+            display: inline-block;
+            background-color: #f4ce14;
+            color: #333;
+            font-size: 0.85rem;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            padding: 0.4rem 1rem;
+            border-radius: 20px;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            color: #f4ce14;
+            margin-bottom: 0.5rem;
+        }
+
+        .hero h2 {
+            font-size: 1.8rem;
+            font-weight: normal;
+            color: #edefee;
+            margin-bottom: 1.5rem;
+        }
+
+        .hero p {
+            max-width: 600px;
+            margin: 0 auto 2rem;
+            font-size: 1.1rem;
+            line-height: 1.7;
+            color: #edefee;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            background-color: #f4ce14;
+            color: #333;
+            padding: 0.85rem 2.5rem;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: bold;
+            transition: background-color 0.2s, transform 0.1s;
+        }
+
+        .btn-primary:hover {
+            background-color: #e2b800;
+            transform: translateY(-1px);
+        }
+
+        /* Features section */
+        .features {
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .features h3 {
+            font-size: 2rem;
+            margin-bottom: 2.5rem;
+            color: #495e57;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            background: #fff;
+            border-radius: 12px;
+            padding: 2rem 1.5rem;
+            box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+            transition: transform 0.2s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-4px);
+        }
+
+        .feature-card .icon {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+        }
+
+        .feature-card h4 {
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+            color: #495e57;
+        }
+
+        .feature-card p {
+            font-size: 0.95rem;
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* API section */
+        .api-section {
+            background-color: #495e57;
+            color: #edefee;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        .api-section h3 {
+            font-size: 2rem;
+            color: #f4ce14;
+            margin-bottom: 1rem;
+        }
+
+        .api-section p {
+            margin-bottom: 2rem;
+            font-size: 1.05rem;
+        }
+
+        .api-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+
+        .api-links a {
+            background-color: #f4ce14;
+            color: #333;
+            padding: 0.6rem 1.4rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 0.9rem;
+            transition: background-color 0.2s;
+        }
+
+        .api-links a:hover {
+            background-color: #e2b800;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: #aaa;
+            text-align: center;
+            padding: 1.5rem;
+            font-size: 0.9rem;
+        }
+
+        footer span {
+            color: #f4ce14;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">Little Lemon</div>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/api/menu/">Menu API</a></li>
+            <li><a href="/admin/">Admin</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="badge">Est. 1994 &bull; Chicago, IL</div>
+        <h1>Little Lemon</h1>
+        <h2>Mediterranean Restaurant</h2>
+        <p>
+            We are a family-owned Mediterranean restaurant focused on traditional
+            recipes served with a modern twist. Fresh ingredients, bold flavors,
+            and warm hospitality — every visit feels like home.
+        </p>
+        <a href="/api/menu/" class="btn-primary">View Our Menu</a>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <h3>Why Guests Love Us</h3>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="icon">🍋</div>
+                <h4>Fresh Ingredients</h4>
+                <p>We source locally and seasonally to bring you the freshest Mediterranean flavors every day.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">📅</div>
+                <h4>Easy Reservations</h4>
+                <p>Book your table online anytime. Our REST API makes table management seamless.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">👨‍🍳</div>
+                <h4>Expert Chefs</h4>
+                <p>Our chefs bring decades of Mediterranean culinary tradition straight to your plate.</p>
+            </div>
+            <div class="feature-card">
+                <div class="icon">🌿</div>
+                <h4>Healthy Options</h4>
+                <p>Many dishes are vegetarian-friendly and prepared with heart-healthy olive oil.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- API section -->
+    <section class="api-section">
+        <h3>REST API</h3>
+        <p>Explore our restaurant management API endpoints below.</p>
+        <div class="api-links">
+            <a href="/api/menu/">GET /api/menu/</a>
+            <a href="/api/booking/">GET /api/booking/</a>
+            <a href="/auth/users/">POST /auth/users/</a>
+            <a href="/auth/jwt/create/">POST /auth/jwt/create/</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 <span>Little Lemon Restaurant</span>. All rights reserved. Built with Django &amp; DRF.</p>
+    </footer>
+
+</body>
+</html>
